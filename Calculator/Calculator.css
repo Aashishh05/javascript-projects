@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+    background-color: #b4ced8;
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    background-color: #3a4452;
+    padding: 20px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 350px;
+}
+
+/* Display */
+form .display {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-bottom: 15px;
+    padding: 10px;
+    min-height: 80px;
+    justify-content: flex-end;
+}
+
+/* Small expression preview above main display */
+form .display .expression {
+    font-size: 14px;
+    color: #8a9bb0;
+    min-height: 20px;
+    word-break: break-all;
+    text-align: right;
+    margin-bottom: 4px;
+}
+
+form .display input {
+    width: 100%;
+    text-align: right;
+    font-size: 40px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fff;
+    font-weight: 300;
+    pointer-events: none; /* readonly but looks clean */
+}
+
+/* Each row */
+.calculator form div {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Buttons */
+.calculator form button {
+    flex: 1;
+    height: 65px;
+    margin: 6px;
+    border-radius: 12px;
+    border: none;
+    font-size: 20px;
+    font-weight: 500;
+    color: #fff;
+    background-color: #44505f;
+    cursor: pointer;
+    box-shadow: -5px -5px 10px rgba(255, 255, 255, 0.05),
+                 5px 5px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.15s, transform 0.1s;
+}
+
+.calculator form button:hover {
+    background-color: #566273;
+}
+
+.calculator form button:active {
+    transform: scale(0.94);
+}
+
+/* Operator buttons — orange */
+form button.equal,
+form button.add,
+form button.sub,
+form button.mul,
+form button.div {
+    background-color: #ff9500;
+}
+
+form button.equal:hover,
+form button.add:hover,
+form button.sub:hover,
+form button.mul:hover,
+form button.div:hover {
+    background-color: #e08900;
+}
+
+/* Utility buttons — lighter gray to distinguish from operators */
+form button.reset,
+form button.del,
+form button.per {
+    background-color: #636e7e;
+    color: #fff;
+}
+
+form button.reset:hover,
+form button.del:hover,
+form button.per:hover {
+    background-color: #737e90;
+}
+
